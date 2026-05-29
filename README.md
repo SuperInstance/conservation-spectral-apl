@@ -95,3 +95,5 @@ When you write `A+.×B` in APL, you're writing the same thing a GPU does: "multi
 ## License
 
 MIT
+
+Part of the [SuperInstance OpenConstruct](https://github.com/SuperInstance/OpenConstruct) ecosystem.
